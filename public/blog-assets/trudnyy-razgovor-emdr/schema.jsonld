@@ -1,0 +1,29 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://www.morozovanatalia.ru/blog/trudnyy-razgovor-emdr/#article",
+      "headline": "Хочу выйти из бизнеса с другом, но не могу сказать: как подготовиться к разговору, который откладываешь годами",
+      "description": "Иногда разговор, который вы откладываете, кажется опасным не потому, что опасен. А потому, что когда-то похожий разговор действительно закончился плохо…",
+      "datePublished": "2026-11-30",
+      "dateModified": "2026-11-30",
+      "inLanguage": "ru",
+      "url": "https://www.morozovanatalia.ru/blog/trudnyy-razgovor-emdr/",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.morozovanatalia.ru/blog/trudnyy-razgovor-emdr/"
+      },
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://www.morozovanatalia.ru/blog-assets/trudnyy-razgovor-emdr/cover/cover.png"
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Наталья Морозова",
+        "jobTitle": "Психолог, EMDR-терапевт"
+      },
+      "wordCount": 1176
+    }
+  ]
+}
