@@ -1,0 +1,28 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://www.morozovanatalia.ru/blog/sobesedovanie-emdr/#article",
+      "headline": "Сократили в 45, а на собеседованиях я теряюсь: как вернуть уверенность после потери работы",
+      "description": "После сокращения на собеседование приходит не только специалист. Приходит человек, которого однажды сочли лишним. Семёну сорок пять. Двадцать лет он…",
+      "datePublished": "2026-12-01",
+      "dateModified": "2026-12-01",
+      "inLanguage": "ru",
+      "url": "https://www.morozovanatalia.ru/blog/sobesedovanie-emdr/",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.morozovanatalia.ru/blog/sobesedovanie-emdr/"
+      },
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://www.morozovanatalia.ru/blog-assets/sobesedovanie-emdr/cover/cover.png"
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Наталья Морозова",
+        "jobTitle": "Психолог, EMDR-терапевт"
+      }
+    }
+  ]
+}
