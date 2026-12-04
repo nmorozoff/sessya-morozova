@@ -1,0 +1,29 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://www.morozovanatalia.ru/blog/tyanet-spasat-emdr/#article",
+      "headline": "Мужчина-спасатель: почему меня тянет к женщинам, которым плохо, и откуда это у взрослых детей алкоголиков",
+      "description": "О спасателях обычно пишут в женском роде. Но мужчины из пьющих семей спасают не меньше. Просто молча. Кириллу тридцать четыре. Его последняя девушка была в…",
+      "datePublished": "2026-12-04",
+      "dateModified": "2026-12-04",
+      "inLanguage": "ru",
+      "url": "https://www.morozovanatalia.ru/blog/tyanet-spasat-emdr/",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.morozovanatalia.ru/blog/tyanet-spasat-emdr/"
+      },
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://www.morozovanatalia.ru/blog-assets/tyanet-spasat-emdr/cover/cover.png"
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Наталья Морозова",
+        "jobTitle": "Психолог, EMDR-терапевт"
+      },
+      "wordCount": 1145
+    }
+  ]
+}
