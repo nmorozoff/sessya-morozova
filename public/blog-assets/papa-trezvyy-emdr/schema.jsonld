@@ -1,0 +1,29 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://www.morozovanatalia.ru/blog/papa-trezvyy-emdr/#article",
+      "headline": "Отец давно не пьёт, а я не могу оставить с ним детей: почему недоверие не уходит",
+      "description": "Самое трудное в истории с трезвым родителем - не прошлое. А то, что он изменился, а ты нет. Артуру тридцать. У него двое сыновей, четыре и шесть лет. Его…",
+      "datePublished": "2026-12-05",
+      "dateModified": "2026-12-05",
+      "inLanguage": "ru",
+      "url": "https://www.morozovanatalia.ru/blog/papa-trezvyy-emdr/",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.morozovanatalia.ru/blog/papa-trezvyy-emdr/"
+      },
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://www.morozovanatalia.ru/blog-assets/papa-trezvyy-emdr/cover/cover.png"
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Наталья Морозова",
+        "jobTitle": "Психолог, EMDR-терапевт"
+      },
+      "wordCount": 1151
+    }
+  ]
+}
