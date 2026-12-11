@@ -1,0 +1,28 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://www.morozovanatalia.ru/blog/dekabrskoe-vygoranie-emdr/#article",
+      "headline": "Декабрь, работа, подарки, семья - и пустота внутри: как не сгореть перед Новым годом",
+      "description": "Кажется, что если остановиться хоть на день, всё рухнет. Но очень часто рушится как раз тот, кто не останавливается. Диме тридцать девять. У него свой…",
+      "datePublished": "2026-12-11",
+      "dateModified": "2026-12-11",
+      "inLanguage": "ru",
+      "url": "https://www.morozovanatalia.ru/blog/dekabrskoe-vygoranie-emdr/",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.morozovanatalia.ru/blog/dekabrskoe-vygoranie-emdr/"
+      },
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://www.morozovanatalia.ru/blog-assets/dekabrskoe-vygoranie-emdr/cover/cover.png"
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Наталья Морозова",
+        "jobTitle": "Психолог, EMDR-терапевт"
+      }
+    }
+  ]
+}
